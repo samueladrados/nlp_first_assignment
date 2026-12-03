@@ -183,6 +183,45 @@ def parse_generated_string(generated_string: str) -> int:
         return -1
 
 
+Q1_INSTRUCTIONS = {
+    0: """You are a bot that predicts the emotion expressed in a tweet.
+            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.
+            Just respond with the letter of the emotion (A/B/C/D).""",
+    1: """You are a bot that predicts the emotion expressed in a tweet.
+            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.
+            anger = annoyance, frustration or rage; joy = happiness or amusement felt now;
+            optimism = hope or confidence about the future; sadness = sorrow, disappointment or grief.
+            Just respond with the letter of the emotion (A/B/C/D).""",
+    2: """Emotion of the tweet? (A) anger, (B) joy, (C) optimism, (D) sadness. Answer with one letter.""",
+}
+
+
+def build_q1_instruction(training, instruction_type, instruction_id, seed,
+                         num_examples_per_class=1, shuffle_examples=False):
+    instruction = Q1_INSTRUCTIONS[instruction_id]
+    if instruction_type == "0-shot":
+        return instruction, []
+    if instruction_type != "few-shot":
+        raise ValueError(f"Unknown instruction type: {instruction_type}")
+    if num_examples_per_class < 1:
+        raise ValueError("num_examples_per_class must be positive")
+    rng = random.Random(seed)
+    examples = []
+    for label, letter in enumerate("ABCD"):
+        candidates = [i for i, (_, gold) in enumerate(training) if gold == label]
+        if len(candidates) < num_examples_per_class:
+            raise ValueError(f"Not enough training examples for class {label}")
+        examples.extend((i, letter) for i in rng.sample(candidates, num_examples_per_class))
+    if shuffle_examples:
+        rng.shuffle(examples)
+    instruction += "\nHere are some examples of inputs and outputs:\n"
+    instruction += "".join(
+        f"Input: {training[index][0]}\nAnswer: {letter}\n"
+        for index, letter in examples
+    )
+    return instruction, [index for index, _ in examples]
+
+
 if __name__ == "__main__":
     # Parse arguments
     args = argparse.ArgumentParser()
@@ -201,9 +240,18 @@ if __name__ == "__main__":
     args.add_argument("--do_sample", action="store_true")
     args.add_argument("--temperature", type=float, default=1.0)
     args.add_argument("--top_p", type=float, default=1.0)
+    args.add_argument("--tweet-eval-compat", action="store_true",
+                      help="Use the shared TweetEval evaluation protocol and save per-fold metadata.")
     args = args.parse_args()
 
     random.seed(args.seed)
+    if args.tweet_eval_compat:
+        from part3.utils.predict_tweet_eval import TweetEvalGeneration, parse_emotion
+
+        if args.batch_size < 1 or args.num_examples_per_class < 1:
+            raise ValueError("--batch_size and --num_examples_per_class must be positive")
+        if "paraphrases" in args.input_path or "ft-lora" in args.model_name:
+            raise ValueError("--tweet-eval-compat supports base models on TweetEval folds only")
 
     # Load cross validation sets
     with open(args.input_path, "rb") as f:
@@ -211,19 +259,16 @@ if __name__ == "__main__":
     
     original_model_name = args.model_name.split("-ft")[0]
 
-    instructions = {
-        0: """You are a bot that predicts the emotion expressed in a tweet.
-            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.
-            Just respond with the letter of the emotion (A/B/C/D).""",
-        1: """You are a bot that predicts the emotion expressed in a tweet.
-            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.
-            anger = annoyance, frustration or rage; joy = happiness or amusement felt now;
-            optimism = hope or confidence about the future; sadness = sorrow, disappointment or grief.
-            Just respond with the letter of the emotion (A/B/C/D).""",
-        2: """Emotion of the tweet? (A) anger, (B) joy, (C) optimism, (D) sadness. Answer with one letter.""",
-    }
-    instruction = instructions[args.instruction_id]
-    if args.instruction_type == "few-shot":
+    instruction = Q1_INSTRUCTIONS[args.instruction_id]
+    selected_indices = {}
+    if args.tweet_eval_compat:
+        examples_folds = {}
+        for fold, data in sets[0].items():
+            examples_folds[fold], selected_indices[fold] = build_q1_instruction(
+                data["training"], args.instruction_type, args.instruction_id,
+                args.seed, args.num_examples_per_class, args.shuffle_examples,
+            )
+    elif args.instruction_type == "few-shot":
         # We use 1 sampled instance from each class from the training set to create the few-shot examples
         examples_folds = {}
         for fold, data in sets[0].items():
@@ -255,12 +300,18 @@ if __name__ == "__main__":
     os.makedirs(args.output_path, exist_ok=True)
 
     def generate_predictions(gen, data, save_data_dict, fold: int, instruction: str, seed: int, batch_size: int):
+        if args.tweet_eval_compat:
+            fold_dir = os.path.join(args.output_path, f"{args.model_name}-fold-{fold}")
+            output_path = os.path.join(fold_dir, "validation_predictions.json")
+            metadata_path = os.path.join(fold_dir, "prediction_run.json")
+            if os.path.exists(output_path) or os.path.exists(metadata_path):
+                raise FileExistsError(f"Prediction output already exists in: {fold_dir}")
         save_data_dict[fold] = {}
         data = list(data)
         n = len(data)
 
-        # Pass 1: batched greedy decoding
-        for start in tqdm(range(0, n, batch_size), desc=f"fold {fold} greedy"):
+        decoding = "sampling" if args.do_sample else "greedy"
+        for start in tqdm(range(0, n, batch_size), desc=f"fold {fold} {decoding}"):
             batch = data[start : start + batch_size]
             sentences = [s for s, _ in batch]
             labels = [l for _, l in batch]
@@ -272,6 +323,8 @@ if __name__ == "__main__":
             else:
                 _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
 
+            if len(generated_strings) != len(batch):
+                raise RuntimeError("The model returned an unexpected number of predictions.")
             for offset, (sentence, label, generated_string) in enumerate(
                 zip(sentences, labels, generated_strings)
             ):
@@ -279,12 +332,13 @@ if __name__ == "__main__":
                 save_data_dict[fold][idx] = {
                     "sentence": sentence,
                     "generated_string": generated_string,
-                    "predicted_label": parse_generated_string(generated_string),
+                    "predicted_label": (parse_emotion(generated_string) if args.tweet_eval_compat
+                                        else parse_generated_string(generated_string)),
                     "label": label,
                 }
 
         # Pass 2: batched sampling retries for invalid predictions
-        for try_count in range(3):
+        for try_count in range(0 if args.tweet_eval_compat else 3):
             failed_idxs = [
                 i for i in range(n)
                 if save_data_dict[fold][i]["predicted_label"] == -1
@@ -313,9 +367,25 @@ if __name__ == "__main__":
                     )
         
         #Save the predictions for fold
-        with open(os.path.join(args.output_path, f"{args.model_name}_{args.instruction_type}_{fold}.json"), "w") as f:
-            # JSON keys must be strings
-            json.dump({str(k): v for k, v in save_data_dict[fold].items()}, f, indent=4)
+        if args.tweet_eval_compat:
+            os.makedirs(fold_dir, exist_ok=True)
+            with open(output_path, "x", encoding="utf-8") as f:
+                json.dump({str(k): v for k, v in save_data_dict[fold].items()}, f, indent=2, ensure_ascii=False)
+            with open(metadata_path, "x", encoding="utf-8") as f:
+                json.dump({
+                    "model_type": args.instruction_type, "model_name": args.model_name,
+                    "fold": fold, "seed": args.seed, "batch_size": batch_size,
+                    "max_new_tokens": 4, "instruction": instruction,
+                    "instruction_id": args.instruction_id,
+                    "few_shot_training_indices": selected_indices[fold],
+                    "num_examples_per_class": args.num_examples_per_class,
+                    "shuffle_examples": args.shuffle_examples,
+                    "do_sample": args.do_sample, "temperature": args.temperature,
+                    "top_p": args.top_p, "parser": "strict", "retries": 0,
+                }, f, indent=2, ensure_ascii=False)
+        else:
+            with open(os.path.join(args.output_path, f"{args.model_name}_{args.instruction_type}_{fold}.json"), "w") as f:
+                json.dump({str(k): v for k, v in save_data_dict[fold].items()}, f, indent=4)
 
     predictions = {}
 
@@ -358,13 +428,17 @@ if __name__ == "__main__":
                 # FT LoRA: one adapter per fold. Base model: load once and reuse.
                 if gen is None or "ft-lora" in args.model_name:
                     free_generation(gen)
-                    gen = Generation(
+                    generation_class = TweetEvalGeneration if args.tweet_eval_compat else Generation
+                    gen = generation_class(
                         args.model_name,
                         device=args.device,
                         adapter_path=resolve_adapter_path(fold),
+                        **({"max_new_tokens": 4} if args.tweet_eval_compat else {}),
                     )
+                    if args.tweet_eval_compat and os.name == "nt":
+                        gen.model.set_use_kernels(False)
 
-                if args.instruction_type == "few-shot":
+                if args.tweet_eval_compat or args.instruction_type == "few-shot":
                     fold_instruction = examples_folds[fold]
                 else:
                     fold_instruction = instruction
@@ -374,17 +448,21 @@ if __name__ == "__main__":
                 )
             free_generation(gen)
         else:
-            if args.instruction_type == "few-shot":
+            if args.tweet_eval_compat or args.instruction_type == "few-shot":
                 instruction = examples_folds[args.fold]
             else:
                 instruction = instruction
             
             # Initialize generation
-            gen = Generation(
+            generation_class = TweetEvalGeneration if args.tweet_eval_compat else Generation
+            gen = generation_class(
                 args.model_name,
                 device=args.device,
                 adapter_path=resolve_adapter_path(args.fold),
+                **({"max_new_tokens": 4} if args.tweet_eval_compat else {}),
             )
+            if args.tweet_eval_compat and os.name == "nt":
+                gen.model.set_use_kernels(False)
 
             generate_predictions(
                 gen, sets[0][args.fold]["validation"], predictions, args.fold, instruction,

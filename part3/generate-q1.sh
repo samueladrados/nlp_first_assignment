@@ -6,13 +6,15 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --gpus=1
 
+set -euo pipefail
+
 date '+[%H:%M:%S-%d/%m/%y]'
 
 PROJECT_HOME=""
 VENV_PATH=""
 
 cd "${PROJECT_HOME}"
-INPUT_ID_PATH="part3/data/cross_validation_sets.pkl"
+INPUT_ID_PATH="part3/data/tweet_eval_folds.pkl"
 OUT="part3/predictions/q1"
 
 echo "Activating environment"
@@ -25,7 +27,7 @@ run () {
   name=$1; shift
   echo ">>> ${name}: $*"
   SECONDS=0
-  python3 part3/utils/generate.py --input_path "${INPUT_ID_PATH}" --output_path "${OUT}/${name}" "$@"
+  python3 -m part3.utils.generate --tweet-eval-compat --input_path "${INPUT_ID_PATH}" --output_path "${OUT}/${name}" "$@"
   echo "${name},${SECONDS}" >> ${OUT}/times.csv
 }
 

@@ -128,7 +128,7 @@ def main():
                         return 130
 
             for model_type in ("zero-shot", "few-shot"):
-                directory = results / "baselines" / model_type
+                directory = results / "q1-baselines" / model_type
                 prediction_dir = directory / f"qwen-0.5b-instruct-fold-{fold}"
                 prediction_path = prediction_dir / "validation_predictions.json"
                 if prediction_path.is_file():
@@ -136,12 +136,15 @@ def main():
                         raise FileNotFoundError(f"Missing prediction metadata: {prediction_dir}")
                     print(f"Fold {fold}, {model_type}: using existing predictions.", flush=True)
                 else:
-                    print(f"Fold {fold}: generating {model_type} predictions.", flush=True)
+                    print(f"Fold {fold}: generating Question 1 {model_type} predictions.", flush=True)
                     if not run([
-                        sys.executable, "-u", "-m", "part3.utils.predict_tweet_eval",
-                        "--input_path", str(folds_path), "--experiment_dir", str(directory),
+                        sys.executable, "-u", "-m", "part3.utils.generate",
+                        "--tweet-eval-compat", "--input_path", str(folds_path),
+                        "--output_path", str(directory),
                         "--fold", str(fold), "--batch_size", str(args.batch_size),
-                        "--model_type", model_type, "--seed", "0",
+                        "--instruction_type", "0-shot" if model_type == "zero-shot" else "few-shot",
+                        "--instruction_id", "0", "--num_examples_per_class", "1",
+                        "--model_name", "qwen-0.5b-instruct", "--seed", "0",
                     ]):
                         print("Cancelled after the current stage.", flush=True)
                         return 130
