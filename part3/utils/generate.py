@@ -28,6 +28,8 @@ class Generation:
         
         if model_name == "llama-3b-instruct":
             mid = "meta-llama/Llama-3.2-3B-Instruct"
+        elif model_name == "llama-1b-instruct":
+            mid = "meta-llama/Llama-3.2-1B-Instruct"
         elif model_name == "qwen-0.5b-instruct":
             mid = "Qwen/Qwen2.5-0.5B-Instruct"
         elif model_name == "qwen-0.5b-instruct-ft-lora":
@@ -187,13 +189,18 @@ if __name__ == "__main__":
     args.add_argument("--fold", type=int, default=None)
     args.add_argument("--instruction_type", type=str, default="0-shot", choices=["0-shot", "few-shot"])
     args.add_argument("--device", type=str, default="cuda")
-    args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=["qwen-0.5b-instruct", "llama-3b-instruct", "qwen-0.5b-instruct-ft-lora"])
+    args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=["qwen-0.5b-instruct", "llama-1b-instruct", "llama-3b-instruct", "qwen-0.5b-instruct-ft-lora"])
     args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
     args.add_argument("--output_path", type=str, default="/home/eilia/nlp1/part3/predictions")
     args.add_argument("--seed", type=int, default=0)
     args.add_argument("--adapter_path", type=str, default=None)
     args.add_argument("--num_examples_per_class", type=int, default=1)
     args.add_argument("--batch_size", type=int, default=16)
+    args.add_argument("--instruction_id", type=int, default=0, choices=[0, 1, 2])
+    args.add_argument("--shuffle_examples", action="store_true")
+    args.add_argument("--do_sample", action="store_true")
+    args.add_argument("--temperature", type=float, default=1.0)
+    args.add_argument("--top_p", type=float, default=1.0)
     args = args.parse_args()
 
     random.seed(args.seed)
@@ -204,9 +211,18 @@ if __name__ == "__main__":
     
     original_model_name = args.model_name.split("-ft")[0]
 
-    instruction = """You are a bot that predicts the category of a news article. 
-            The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology. 
-            Just respond with the letter of the category (A/B/C/D)."""
+    instructions = {
+        0: """You are a bot that predicts the emotion expressed in a tweet.
+            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.
+            Just respond with the letter of the emotion (A/B/C/D).""",
+        1: """You are a bot that predicts the emotion expressed in a tweet.
+            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.
+            anger = annoyance, frustration or rage; joy = happiness or amusement felt now;
+            optimism = hope or confidence about the future; sadness = sorrow, disappointment or grief.
+            Just respond with the letter of the emotion (A/B/C/D).""",
+        2: """Emotion of the tweet? (A) anger, (B) joy, (C) optimism, (D) sadness. Answer with one letter.""",
+    }
+    instruction = instructions[args.instruction_id]
     if args.instruction_type == "few-shot":
         # We use 1 sampled instance from each class from the training set to create the few-shot examples
         examples_folds = {}
@@ -220,13 +236,18 @@ if __name__ == "__main__":
             unique_labels = list(set(gold_labels))
             # Match instruction / user turn / fine-tuning: Answer: + letter A/B/C/D
             map_label_to_letter = {0: "A", 1: "B", 2: "C", 3: "D"}
+            demos = []
             for l in unique_labels:
-                index_for_class = [i for i, x in enumerate(gold_labels) if x == l]   
+                index_for_class = [i for i, x in enumerate(gold_labels) if x == l]
                 chosen_index = random.sample(index_for_class, args.num_examples_per_class)
                 letter = map_label_to_letter[l]
-                examples_text += f"Input: {examples[chosen_index[0]][0]}\nAnswer: {letter}\n"
-            
-            examples_folds[fold] = instruction + examples_text
+                demos += [(examples[i][0], letter) for i in chosen_index]
+            if args.shuffle_examples:
+                random.shuffle(demos)
+            for text, letter in demos:
+                examples_text += f"Input: {text}\nAnswer: {letter}\n"
+
+            examples_folds[fold] = instruction + "\n" + examples_text
             print(examples_folds)
     elif args.instruction_type != "0-shot":
         raise ValueError(f"Instruction type {args.instruction_type} not found")
@@ -244,7 +265,12 @@ if __name__ == "__main__":
             sentences = [s for s, _ in batch]
             labels = [l for _, l in batch]
 
-            _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
+            if args.do_sample:
+                _, generated_strings = gen.generate_samples_batch(
+                    sentences, instruction, seed=seed + start,
+                    temperature=args.temperature, top_p=args.top_p)
+            else:
+                _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
 
             for offset, (sentence, label, generated_string) in enumerate(
                 zip(sentences, labels, generated_strings)
