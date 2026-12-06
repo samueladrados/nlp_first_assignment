@@ -1,0 +1,2600 @@
+{
+  "0": {
+    "sentence": "I'm a little sad that there's not actually a video called Dance of the Hillary, virus or not.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "1": {
+    "sentence": "\"Moose killed my parents.\"",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "2": {
+    "sentence": "BEN \"[NAME]\" LOVEJOY!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "3": {
+    "sentence": "Hopefully you saved that letter!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "4": {
+    "sentence": "good luck! I wish you the best <33",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "5": {
+    "sentence": "Maybe it's fantasy.....I just feel like the stock for a lot of these Ducks is reallllll low right now",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "6": {
+    "sentence": "Play hard, but we don't want to reveal our secret raptor killing strategy until the playoffs...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "7": {
+    "sentence": "Yeah I know what you meant. Fuck the police, most of them are vile pieces of shit, they deserve every kick in the back they get.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "8": {
+    "sentence": "Usually they dont even show up when you call them and they are a rare sight in the city. Good luck finding one.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "9": {
+    "sentence": "Sad thing is it would probably forcibly ground the plane.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "10": {
+    "sentence": "Better hope nobody steals your keys",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "11": {
+    "sentence": "If it's true i'm sad he's leaving but I wish him nothing but the best.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "12": {
+    "sentence": "If Studio MDHR did this, I'd buy it.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "13": {
+    "sentence": "Men are the worst.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "14": {
+    "sentence": "Must be a tough life when all you can think about is sad stories to keep you from enjoying anything.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "15": {
+    "sentence": "Rip I guess.... Hope op does that Also happy cake day!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "16": {
+    "sentence": "that was so sad :(",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "17": {
+    "sentence": "[NAME] wept.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "18": {
+    "sentence": "How dare you! Don’t you know seatbelts cause autism!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "19": {
+    "sentence": "You fool! Now look what you've unleashed!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "20": {
+    "sentence": "Good luck! Let ~~me~~us know how it goes!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "21": {
+    "sentence": "The comments on this thread are what I expected and that makes me sad.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "22": {
+    "sentence": "The fact you have to explain this at the third grade level is pathetic. People think somone preventing his own murder is a tragedy.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "23": {
+    "sentence": "If that’s true it’s very desperate. You would think he had some better way of communicating.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "24": {
+    "sentence": "I havent done a full rewatch since the finale. I think I might be ready",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "25": {
+    "sentence": "Oh hell yeah",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "26": {
+    "sentence": "This just makes me feel inferior at this point.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "27": {
+    "sentence": "I feel sorry for people that think Reddit (or even some random sub-reddit) is \"an international stage\".",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "28": {
+    "sentence": "Not sure, I'm not good at expressing my feelings, and sometimes I get angry and say things that very hurtful",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "29": {
+    "sentence": "So you then took that lie and began aggressively cheating on him? Your post history. Wow.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "30": {
+    "sentence": "Happy MLK day",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "31": {
+    "sentence": "literally I feel like crying",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "32": {
+    "sentence": "You are fucking retarded",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "33": {
+    "sentence": "I'm gonna think of a jojo reference for every situation, just you wait reddit. Just you wait...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "34": {
+    "sentence": "Wife left me and I am just broken. relapsed tonight from 7 years clean and just not seeing a point anymore",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "35": {
+    "sentence": "Yeah I wish they could just finish 9th every year in the conference",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "36": {
+    "sentence": "I plan on being respectful lol. I hope he’s there.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "37": {
+    "sentence": "toxic players will sure show you the ways soon enough. Hope you got the game for free.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "38": {
+    "sentence": "Going by it's [NAME] rating though, the district should be leaning blue. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "39": {
+    "sentence": "I really pity those unfree Cuban babies. It’s just sad.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "40": {
+    "sentence": "That’s so scummy, I’m hoping the pepperoni just slid down? ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "41": {
+    "sentence": "Yeah, sadly, looks like this champ will be pretty opressive. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "42": {
+    "sentence": "Ouch. Hurts because it's true.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "43": {
+    "sentence": "If I ever see that in my area, that will be a bullet to the head. Fuck Reddit's rules.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "44": {
+    "sentence": "Are you fucking serious? That’s a foul??",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "45": {
+    "sentence": "I honestly hope you do that",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "46": {
+    "sentence": "Hi, everyone! This is my 13 minute action/comedy short film, JUICY! I hope you all enjoy! Feedback is welcome. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "47": {
+    "sentence": "This made my rainy day",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "48": {
+    "sentence": "they dont pay shit",
+    "generated_string": "(A)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "49": {
+    "sentence": "Them boys smelling even more blood in the water. Rack them fuckin points up boys!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "50": {
+    "sentence": "I am generally a happy person. If you like to pay millions of dollars to semi-literates to represent your government, it's up to you!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "51": {
+    "sentence": "If you have schools in your city, I got bad news for ya champ...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "52": {
+    "sentence": "Man, that sounds like a big stuff around. Good luck getting it sorted",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "53": {
+    "sentence": "I’m really sorry about your situation :( Although I love the names Sapphira, Cirilla, and Scarlett!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "54": {
+    "sentence": "The sad part about this is that these memes are more Gen Z if anything...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "55": {
+    "sentence": "Damn [NAME] is KILLING it",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "56": {
+    "sentence": "[NAME] has had this problem forever. Hopefully she fixes it, because it gets old and is a relationship killer ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "57": {
+    "sentence": "I hope so but doubt it...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "58": {
+    "sentence": "I feel so bad for [NAME]. It was probably hard to concentrate on this match with the things going on in his personal life",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "59": {
+    "sentence": "> pushed all of them Hey dumbass you pushed the emergency button",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "60": {
+    "sentence": "Ooh you made them?! Awesome!! I hope you enjoyed them. 5 cheeses sounds like a great decision.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "61": {
+    "sentence": "Soooo [NAME] is f**ked",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "62": {
+    "sentence": "Feels good man",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "63": {
+    "sentence": "How tf do you not expect people to find them they're the first things that show up when you search joji",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "64": {
+    "sentence": "Yeah cause no man has ever been falsely imprisoned due to allegations proven later to be false",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "65": {
+    "sentence": "You need to recheck your science. A simple Google search will yield research articles showing a biological and genetic basis for being LGBT. Happy reading!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "66": {
+    "sentence": "This happens to me all the time I’m so sorry 😣 it’s always with burgers, too. So painful. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "67": {
+    "sentence": "You're going to be free one day, but never if you stop trying. Every weeks a new week, goodluck !",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "68": {
+    "sentence": "I sure hope so! Otherwise, I've been in the wrong sub.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "69": {
+    "sentence": "Yea, I'm willing to bet the auto makers have known about this technology for quite a while.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "70": {
+    "sentence": "I live in Canterbury haha",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "71": {
+    "sentence": "It also makes me cry! but because it shows how far [NAME] has fallen...",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "72": {
+    "sentence": "I heard the ostrich was sick.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "73": {
+    "sentence": "My kitten just got very happy when Pasta scored. Such loud purrs! I was happy too.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "74": {
+    "sentence": "I have more faith in [NAME] than anyone on the court to make a 3. Strange world",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "75": {
+    "sentence": "Sadly there's a good chance that you still need a car anyway because that affordable neighborhood will involve a one hour commute.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "76": {
+    "sentence": "This just reminded me to continue designing that bloody website.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "77": {
+    "sentence": "Exactly. We’re only here for the money, assholes. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "78": {
+    "sentence": "Except [NAME] still went with the happy ending instead of ending it at the Aningaaq scene.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "79": {
+    "sentence": "Hope his bare hands are as clean as the griddles. Ready to eat foods need to be handled with gloves . Very cool machine though .",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "80": {
+    "sentence": "I’m sure the hornet will be happy if their curse is over!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "81": {
+    "sentence": "For [NAME] sake, they used OFFICIAL ones , my god. Fucking animals.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "82": {
+    "sentence": "Not at all. It's great of course for financial reasons, but it then makes me worried about how much time she'll have for a relationship.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "83": {
+    "sentence": "How dare you, she's in your flair too!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "84": {
+    "sentence": "it's hurting my heart :( why did you leave me",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "85": {
+    "sentence": "You're probably joking but [NAME] has been pretty insightful regarding the yellow vests in France. I was impressed.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "86": {
+    "sentence": "Well [NAME] made me laugh",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "87": {
+    "sentence": "Enjoy it! You have a good one for your first!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "88": {
+    "sentence": "Gonna be sad when Gameday is inside a gym for shooty hoops. I already miss CFB :(",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "89": {
+    "sentence": "One dumbass who hasn’t watched Hereditary complaining about meaningless awards on the Internet means... eh. I lost my point. Go watch Hereditary",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "90": {
+    "sentence": "At home with a viral infection right now! Praying for death and to the god of paracetamol. Ugh.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "91": {
+    "sentence": "So this is how democracy dies... With thunderous upvotes.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "92": {
+    "sentence": "Im so sad how that movie turned out. We could have achived something good",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "93": {
+    "sentence": "I would say make it NSFW but I won't joke. We don't work here",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "94": {
+    "sentence": "I am unconcerned.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "95": {
+    "sentence": "> punishment for saying no to rape Surely if you wanted to rape someone you'd have to punish them for saying yes...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "96": {
+    "sentence": "You don't really work for the TSA if they aren't paying you. You are a slave. Go home.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "97": {
+    "sentence": "Are you daft ... ? That is and always has been the proposal. [NAME] don't listen and don't care though. Fucking dumbass.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "98": {
+    "sentence": "That's too many pills",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "99": {
+    "sentence": "I'll pass the \"I'm not crying you're crying!\" part. Yeah I'm crying. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "100": {
+    "sentence": "So much lonely",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "101": {
+    "sentence": "Still is glitched to this day.... sad",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 3
+  },
+  "102": {
+    "sentence": "Now you have to make up all these downvotes with some low-hanging-fruit criticism comment of [NAME] or [NAME]. Good luck and cheers!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "103": {
+    "sentence": "Hope you're not [RELIGION], 'cause that ain't kosher... ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "104": {
+    "sentence": "That's what I'd hope for! Retool the D day 1, if we could find a gem at QB day 2. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "105": {
+    "sentence": "Glad to see [NAME] back",
+    "generated_string": "(D)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "106": {
+    "sentence": "This is exactly what it's been like. I feel personally victimised by it all",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "107": {
+    "sentence": "I don’t know why but watching this makes me super happy!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "108": {
+    "sentence": "I’m so sorry 🤪",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "109": {
+    "sentence": "I did twist my ankle trying to play that on DDR.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "110": {
+    "sentence": "Yeah that was inexcusable",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "111": {
+    "sentence": "Fuuuuuck. That’s the worst I’ve seen.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "112": {
+    "sentence": "This hits hard, sadly both of my relationships have been toxic so I've decided not to start any new ones until I start going to uni ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "113": {
+    "sentence": "Just get him out of my sight I’m tired of losing and those who contribute to it",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "114": {
+    "sentence": "Sorry you had to live there. Good news is they are demolishing it in 2020.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "115": {
+    "sentence": "Holy shit bro",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "116": {
+    "sentence": "I'm literally screaming.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "117": {
+    "sentence": "Such bullshit. Reloading components included? Not that they'd let that stand in subsequent laws if it is.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "118": {
+    "sentence": "Well I'm trying to improve, man ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "119": {
+    "sentence": "Any rap song because I hate it",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "120": {
+    "sentence": "As an [NAME], I apologize for the cranky old conservatives who are probably making ridiculously uninformed comments about your country right now :/",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "121": {
+    "sentence": "[NAME] living her best life in Germany.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "122": {
+    "sentence": "Lmfao lonzo? That guy is not nba talent. World is gonna spank that ass",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "123": {
+    "sentence": "I would hope the guy is genuine and honest, but in my circumstances, there's not much closure. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "124": {
+    "sentence": "Great! I hope we can make our loan system work better",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "125": {
+    "sentence": "Insomuch that I'll probably avoid any Stahly products in future :|",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "126": {
+    "sentence": "I wish that too.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "127": {
+    "sentence": "Well let’s hope so.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "128": {
+    "sentence": "I truly hope so",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "129": {
+    "sentence": "I want to change though. If I'm around those people I will remain the same way. Right?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "130": {
+    "sentence": "Yo where they at, I want to celebrate with them.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "131": {
+    "sentence": "Read divorce busting and kill all marriage counselors. As much as it sucks...youve been given a gift by him giving you time.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "132": {
+    "sentence": "You really don't comprehend anything my man, now do you? Goodness gracious the amount of stupidity. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "133": {
+    "sentence": "Or just get the fuck out and never look back.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "134": {
+    "sentence": "Me me big sad.",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 3
+  },
+  "135": {
+    "sentence": "Also Strike Anywhere. This thread makes my heart happy. <3",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "136": {
+    "sentence": "Damn, still hoping...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "137": {
+    "sentence": "I had a friend send me a 3+ hour paranoid conspiracy documentary, zeitgeist I think it was called... Wasted 10 minutes before I noped the fuck out..",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "138": {
+    "sentence": "For both of you together? The fuck company are you using.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "139": {
+    "sentence": "And there you have it, the left who argue with personal attacks and cnn buzzwords.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "140": {
+    "sentence": "They are all good right now. Pick the one that interests you and enjoy yourself.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "141": {
+    "sentence": "This, in top of my already terrible mental health, is the reason why I'm severely underweight and need help.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "142": {
+    "sentence": "Very cool toys, very cool video, very cool hostd",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "143": {
+    "sentence": "It's good though because itll make you cherish the happy times while youre in them, instead of lookinf back on them.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "144": {
+    "sentence": "Happy Together. It feels so natural.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "145": {
+    "sentence": "Hold my wine, I have to go vomit in sorrow. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "146": {
+    "sentence": "i'm enjoying this so much",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "147": {
+    "sentence": "Happy Mic Day!",
+    "generated_string": "(D)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "148": {
+    "sentence": "[NAME] FIRED.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "149": {
+    "sentence": "Shaving her legs, hoping the video didn’t cut short and that’s all she shaved in there....",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "150": {
+    "sentence": "holy shit that's bad, maybe the extremist right can't meme either?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "151": {
+    "sentence": "Well 216 is out now and Im crying. [NAME] why?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "152": {
+    "sentence": "It will be carefully tailored to piss their parents off, which I will enjoy greatly :-)",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "153": {
+    "sentence": "Good luck!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "154": {
+    "sentence": "I'm happy I live in a country where machete attacks don't have to be a real concern.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "155": {
+    "sentence": "Please post any news you may find about her fate. This is so sad and so wrong. We need to know what happens to her.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "156": {
+    "sentence": "I'd piss right on their floor. Fuck this.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "157": {
+    "sentence": "Bro, he left his team in the middle of the game... idc what argument you have with [NAME] you still left your team.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "158": {
+    "sentence": "I am trying they try to say I’m fake even though I’m trying it’s painful to talk to them sometimes",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "159": {
+    "sentence": "America is not a country, it's a fucking business. if you have zero money, no one cares about you.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "160": {
+    "sentence": "we can only hope",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "161": {
+    "sentence": "I wanna die I don't wanna live anymore I really wanna die so bad Please return me to the dark abyss I long for death’s sweet kiss",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "162": {
+    "sentence": "I would play the fuck out of this game",
+    "generated_string": "(A)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "163": {
+    "sentence": "Glad you came to your senses. Go feel uncomfortable about Lola bunny in Space Jam again.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "164": {
+    "sentence": "Take a note to PM me if you do, I'll happily pay for one!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "165": {
+    "sentence": "yikes I am not reading that, the napkins are over there sir, have a nice day",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "166": {
+    "sentence": "Sad, but American",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 3
+  },
+  "167": {
+    "sentence": "[NAME] is a hungry little bastard.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "168": {
+    "sentence": "what the fuck do you learn in first grade that’s so important anyway?",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "169": {
+    "sentence": "It's honestly the best news I've heard all season.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "170": {
+    "sentence": "There’s no evidence that 12-step programs work any better than no program, so you’re not missing anything if you quit. Good luck.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "171": {
+    "sentence": "I provoked by breathing too hard. And yes, I hate that. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "172": {
+    "sentence": "Just reading this makes me sick",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "173": {
+    "sentence": "Going to my favorite greasy burger place in Madison tonight to celebrate my ability to eat delicious burgers whenever I want because I'm in my early 20's",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "174": {
+    "sentence": "What a loser, sad. ",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 3
+  },
+  "175": {
+    "sentence": "Talk about an oldddd school shit coin.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "176": {
+    "sentence": "You can't stop [NAME], you can only hope to contain him",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "177": {
+    "sentence": "Best of luck in Cleveland, Plaw Dog!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "178": {
+    "sentence": "I wish I had known this when my kitty ran off years ago. 😭",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "179": {
+    "sentence": "Hurr durr everyone needs to worry about other people’s problems",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "180": {
+    "sentence": "Those are different, you don't tie that shit to the weakest part, they just stay on there by magic",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "181": {
+    "sentence": "Just rumors online, it most likely won't happen",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "182": {
+    "sentence": "Omg enough of all the damn hashtags, it’s not 2016 anymore",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "183": {
+    "sentence": "-9 and I’m out shopping. Sun is out feels great.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "184": {
+    "sentence": "I’m sorry but [NAME] has better memes",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "185": {
+    "sentence": "Oh. Sorry.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "186": {
+    "sentence": "I beat my dad",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "187": {
+    "sentence": "Glad he survived or it might have become a *dead*lift.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "188": {
+    "sentence": "Blow me you feckless moron, I was out of state. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "189": {
+    "sentence": "happy new year buddy!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "190": {
+    "sentence": "Surely hope so, buddy. Surely hope so.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "191": {
+    "sentence": "Holy balls! I hope that's your neighbor.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "192": {
+    "sentence": "I’m always reminded by my relatives on my birthday asking me if I have a girlfriend yet. Sorry bro ima yeet out of the social norm.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "193": {
+    "sentence": "He's really likeable but has some flaws. I hope I'm wrong but i don't see him being a phenom like [NAME]",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "194": {
+    "sentence": "Ded game we should be happy we have a new hero",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "195": {
+    "sentence": "Maybe you'll get lucky and it will fall apart before they go through with it.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "196": {
+    "sentence": "i feel like slapping /s after everything sucks the fun out. it's not my fault people are autistic.... /s",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "197": {
+    "sentence": "Try Venezuela. It's your communist utopia in action.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "198": {
+    "sentence": "I'm going to hold out hope for something minor even though it looked really bad. Just going to wait for the official news.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "199": {
+    "sentence": "You're right, it's relatable. Hope everything's OK for you ",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "200": {
+    "sentence": "Honestly, I'm just happy I got traded to you guys, rather than a team like the Leafs or H*bs",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "201": {
+    "sentence": "Downvoting in hopes it will make this news go away",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "202": {
+    "sentence": "No idea but as of last year there was a cat that liked to hang out there. Hope he’s okay ❤️",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "203": {
+    "sentence": "Because they enjoy their toxic umoderated cesspool, apparently. Either way i'm done trying to care.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "204": {
+    "sentence": "So what you are saying is that you are not a serious guitarist is you use finger guards?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "205": {
+    "sentence": "This makes me so happy!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "206": {
+    "sentence": "Tell your husband. Its lies by omissions. Who are you to pick and choose what HE wants to know.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "207": {
+    "sentence": "I see notifications of people commenting the source but this sub must auto delete or something. Sorry, guys. I binged her and found me quick though. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "208": {
+    "sentence": "I miss [NAME]",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "209": {
+    "sentence": "Sorry for your loss yesterday. Your team is poised to do even better in the years to come and hopefully they will.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "210": {
+    "sentence": "Got it. Sorry you feel that way man. I hope you find your own way to impact the game or enjoy it next year.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "211": {
+    "sentence": "Oh god another injury",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "212": {
+    "sentence": "I would hate to see another [NAME] situation where [NAME] gets hurt again because he wasn't fully recovered.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "213": {
+    "sentence": "Yeah... THEY are the one looking for attention. This type of comments should be ignored. I hate troll comments.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "214": {
+    "sentence": "This is something kids do on their twitch streams to get subs, pretty sad.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "215": {
+    "sentence": "16-37 and 25 fta. [NAME] is so fucking overrated. Volume chucker/flopper in a fast paced no defense league.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "216": {
+    "sentence": "I do this but but feel better in the end because I use it for procrastination. It's a weird combinational to feel better and worse while cleaning.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "217": {
+    "sentence": "I punch them in the throat before they get the chance to speak.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "218": {
+    "sentence": "\"Here's your fucking well done with pink in the center [NAME], jsut like youre stupid fucking table wants!\"",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "219": {
+    "sentence": "I hate these memes because [NAME] never cared if he did or didn't have a nose.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "220": {
+    "sentence": "Everytime I get to hug someone.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "221": {
+    "sentence": "Ahh. Both of those are very good. Hope you enjoy them as much as I did.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "222": {
+    "sentence": "What the hell was that",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "223": {
+    "sentence": "It's hard to have a nuanced opinion, innit? But I don't like everything he does. This is one if them.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "224": {
+    "sentence": "Hope he gets rich from this too!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "225": {
+    "sentence": "Cool! Glad to see some cooperation.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "226": {
+    "sentence": "The wage, you Fucking troll. But you don't care do you? See your post history.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "227": {
+    "sentence": "Just like that fucking idiot that was just trying to kidnap that woman, and chased her into a Karate studio... turned out just about the same.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "228": {
+    "sentence": "I'd smash",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "229": {
+    "sentence": "Fuck a newspaper",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "230": {
+    "sentence": ">Have a good time debating the people in your head, looks like you're having fun.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "231": {
+    "sentence": "[NAME] bless them and their racist logo",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "232": {
+    "sentence": "I didn’t know I’m sorry",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "233": {
+    "sentence": "mystery solved.",
+    "generated_string": "(D)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "234": {
+    "sentence": "I'm just glad we'll be getting either [NAME] or [NAME]. They both seem like they'll be beasts and it'll fill our greatest position of need",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "235": {
+    "sentence": "WHAT THE HELL!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "236": {
+    "sentence": "Now *I’M* angry",
+    "generated_string": "A",
+    "predicted_label": 0,
+    "label": 0
+  },
+  "237": {
+    "sentence": "It was a painful cringe, too. Are we masochists?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "238": {
+    "sentence": "Quite enjoying this tbh",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "239": {
+    "sentence": "I see you utilized it. 3.5? Sad.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "240": {
+    "sentence": "Congratulations! Hard work always pays off! :) Hope you enjoy your new job!!",
+    "generated_string": "(C)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "241": {
+    "sentence": "Happy cake day!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "242": {
+    "sentence": "Another day, another destiny! ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "243": {
+    "sentence": "You just gotta have little faith. They are gonna need more money and maybe then we can get to Tahiti.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "244": {
+    "sentence": "Congrats!!! Happy for you.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "245": {
+    "sentence": "you dirty karma theft",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "246": {
+    "sentence": "I know a couple of people who are. It's amazing to watch.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "247": {
+    "sentence": "Damnit Morty! D'you see wha-rrrgh-t you've done!? We're fucked Morty, the squirrels - they're recruiting dolphins now Morty. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "248": {
+    "sentence": "Try to think a bit harder.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "249": {
+    "sentence": ">the decades after WWII That includes 1950. If you want to insult me, read your own fucking post first",
+    "generated_string": "(A)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "250": {
+    "sentence": "I enjoyed this nearly as much as I enjoy too many pints.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "251": {
+    "sentence": "No you are providing more than enough evidence. Post histories do exist. Now fuck off.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "252": {
+    "sentence": "I remember running into teachers at the grocery store or whatever when I was a little kid and having that same feeling!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "253": {
+    "sentence": "I'm really happy he and [NAME] are finding success",
+    "generated_string": "(D)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "254": {
+    "sentence": "Yeah, he does. Just because he draws different conclusions than you doesn't mean he isn't reading [NAME]. Get out of your little bubble.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "255": {
+    "sentence": "Let's hope January treats us a little better than December.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "256": {
+    "sentence": "It's sad how long it took me to get that. Haha got em",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "257": {
+    "sentence": "Damned asshole trouble maker!! Someone has mummy issues. 👀",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "258": {
+    "sentence": "I always feel so bad for [NAME] when I watch this scene.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "259": {
+    "sentence": "My wife is divorcing me because I glued [NAME] face onto all of our family photos He looks good with her body",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "260": {
+    "sentence": "I literally cried out IS THAT MATT BERRY?!?!?!?!?!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "261": {
+    "sentence": "Is...Is this a Hitman themed FE Shitpost?...I dunno whether to be happy or impressed by this.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "262": {
+    "sentence": "He's 38 he should retire I hope he at least gets traded to a contender",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "263": {
+    "sentence": "Honestly his post was a little sad. The fact that it got upvotes makes me want to avoid this sub over the summer.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "264": {
+    "sentence": "Glad I tend to post pics of my cats and not myself.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "265": {
+    "sentence": "THATS WHAT SHE SAID...HAHAHAHAHAHAHA!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "266": {
+    "sentence": "I'm really excited for [NAME]. He seems to be continually improving in this stretch of games. I'm hoping he stays up once [NAME] is healthy.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "267": {
+    "sentence": "It is genuinely hard to imagine what the Magic basketball experience will be like when these two legends are no longer in their roles.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "268": {
+    "sentence": "THIS IS TRAUMATISING",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "269": {
+    "sentence": "I would think that I hope the Wilpons die.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "270": {
+    "sentence": "My fiancé and I went to a friends house and just hung out until midnight and watched fireworks, it was so chill and perfect!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "271": {
+    "sentence": "Hopefully he gets traded",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "272": {
+    "sentence": "Glad someone brought that up.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "273": {
+    "sentence": "I'm sorry it happened like that for you. I really can't imagine.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "274": {
+    "sentence": "Can't relate because the sadness and loneliness is constant 😎",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "275": {
+    "sentence": "[NAME] is fucking destroying Bama and I LOVE IT",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "276": {
+    "sentence": "Hey it’s not bad though! Quick recovery, just follow their rules! Good luck!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "277": {
+    "sentence": "[NAME]: I'm sorry that happened. I hope you weren't totally friendless on your 30th!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "278": {
+    "sentence": "Wow, you folks sure are salty about losing the midterms! Pathetic?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "279": {
+    "sentence": "Fuck the haters [NAME] > Everybody",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "280": {
+    "sentence": "Yeah thank you you ungrateful bast.....",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "281": {
+    "sentence": "i hate [NAME] and 20 good men",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "282": {
+    "sentence": ">cat beby the fuck is wrong with you",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "283": {
+    "sentence": "I enjoy that general area. Sections 203-205 are good sections pricewide and view wise",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "284": {
+    "sentence": "I don't mean at Blizzcon but shortly after, like a week, imo that would have been for the best for the players and everyone involved",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "285": {
+    "sentence": "Fuck you.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "286": {
+    "sentence": "You shut your mouth",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "287": {
+    "sentence": "Lmao I hope I’m not the only one who gets this",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "288": {
+    "sentence": "I stand corrected. As I said, wonderful charities. I will always enjoy GDQ, just not revalant to my experience.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "289": {
+    "sentence": "Outrage over something that isnt even true. Thats sad man Edit: well the bandwaggoning part is true",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "290": {
+    "sentence": "My husband and I have been circling the drain for years. :(",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "291": {
+    "sentence": "Feels good getting a number next to our name again.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "292": {
+    "sentence": "I know it's like this hipster phrase it's so stupid like you're not from the south you dumb motherfuker.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "293": {
+    "sentence": "NEVER RUNNING FROM A REAL FIGHT!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "294": {
+    "sentence": "You should've smashed his head into it.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "295": {
+    "sentence": "The attraction and the action are two separate things, and you know that. No one chooses who they are attracted to. Stop it. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "296": {
+    "sentence": "I despise [NAME] and all his cronies",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "297": {
+    "sentence": "Good for you for shutting that door! You are not responsible for him. He’s a grown ass man who made his own mistakes.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "298": {
+    "sentence": "Wow, so he was pulling his own little mini [NAME] scam. Explains why he couldn't use your reporting tool.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "299": {
+    "sentence": "Toxic feminism is ti blame",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "300": {
+    "sentence": "I'm glad you made a Reddit account to inform us how much you totes don't care bro",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "301": {
+    "sentence": "Good luck with writing in the future :D Everyone has to have their critics...right?",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "302": {
+    "sentence": "[NAME] is a MOTHERFUCKER",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "303": {
+    "sentence": "The third period is going to be uncomfortable and I preemptively hate it.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "304": {
+    "sentence": "Monero enthusiast here. Make me happy and call me a liar again.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "305": {
+    "sentence": "If he was stuttering the words \"I sell to others and we need to do your time on.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "306": {
+    "sentence": "Yeah odd, as those items would identify her. And it would seem like an easier job to burn them to unrecognisable remains. ",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "307": {
+    "sentence": "I don't think you're allowed to administer a vaccine to someone who is sick/injured.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "308": {
+    "sentence": "Wow... I’m so glad that my dog is lazy like me.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "309": {
+    "sentence": "It was received on Jan 25th at 9:22 am .81627 BTC and $3800. for it with a $600. fee. Happy!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "310": {
+    "sentence": "Too bad he went back home to Nepal, it's always great seeing these young spinners getting a go in the BBL.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "311": {
+    "sentence": "Seriously, it really made me happy! I hope when OP scrolled through she felt a little tingle of happiness too.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "312": {
+    "sentence": "😂 i need one too i’m on break and honestly my life revolves around reddit at this point, cake day is special enjoy it! ",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "313": {
+    "sentence": "Reading this made me happy and I don't even know you. Keep doing your thing!🙌🏼",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "314": {
+    "sentence": "I don't think you can really go wrong with any of them, but I would suggest to watch him against South Carolina this year.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "315": {
+    "sentence": "Look on the bright side, you might never need to worry about that ever again.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "316": {
+    "sentence": "College is a very lonely place. Very stressful, very lonely. [NAME]. Good luck out there man.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "317": {
+    "sentence": "She is probably cheating on you. :(",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "318": {
+    "sentence": "What the fuck is this about?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "319": {
+    "sentence": "Fuck so obvious",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "320": {
+    "sentence": "I don’t like [NAME] in the slightest but I hate [NAME] even more. Get her Belcalis",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "321": {
+    "sentence": "That's that frequency dying in your ears. Enjoy it, because you will never hear that exact frequency again",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "322": {
+    "sentence": "Had one good year that was it, then joins a god squad that struggles to qualify",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "323": {
+    "sentence": "I'm sad can someone make me feel better Feel like shit rn just want [NAME] back",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "324": {
+    "sentence": "BOUNDARIES. have some boundaries. say no. don't go. this is frustrating to read, honestly. don't do things that you hate doing.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "325": {
+    "sentence": "Glad I took the 1st half spread",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "326": {
+    "sentence": "Try your luck with ranked. it you stick it out enough you'll get high enough to play with good players",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "327": {
+    "sentence": "He’s gone soon I would imagine, hope we can get a late-mid round pick for him, like a 5th",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "328": {
+    "sentence": "Don't wear out our [NAME]. We need him if this season is going to amount to anything.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "329": {
+    "sentence": "I for one am happy for [NAME] ballin out. Now let's go win this game !!!!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "330": {
+    "sentence": "Someone with erectile dysfunction already can't (conventionally) orgasm. What the fuck are you talking about?",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "331": {
+    "sentence": "What a beautiful memory for you to have found. So sorry for your loss ❤️",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "332": {
+    "sentence": "Firm, but gentle. Baby hamsters or live goldfish. Soft female hands caressing my balls is a wonderful feeling. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "333": {
+    "sentence": "Hope gallery for sure, had [NAME] do mine and a good friend back in 2015. Not sure if he’s still there, however.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "334": {
+    "sentence": "Not really cringe. Just sad.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "335": {
+    "sentence": "Well the good news is once all the boomers die off you won't have any pesky old people to blame anymore.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "336": {
+    "sentence": "Fuck [NAME] pai",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "337": {
+    "sentence": "My friend and I have been having good fun queuing Mei/Winston, trololo, and 2 bottles of whisky.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "338": {
+    "sentence": "Meanwhile my sister won’t even hug my goodbye when I drop her off at school.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "339": {
+    "sentence": "Do you have any non anecdotal stuff to say or? Also burden of proof is a thing, you made a claim, prove it or fuck off",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "340": {
+    "sentence": "So happy for your strong stance and to help him on his way out of your life.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "341": {
+    "sentence": "i curse you",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "342": {
+    "sentence": "This is a hate sub",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "343": {
+    "sentence": "Hoping LSU can kill 2 minutes and 20 seconds of clock here and not let UCF score more...",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "344": {
+    "sentence": "[NAME] just wants to post pics of her facetuned of herself for attention while acting morally superior to those other girls. fuck off",
+    "generated_string": "(A)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "345": {
+    "sentence": "Somebody gettin fired",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "346": {
+    "sentence": "My turn should arrive this year. At least this place will allow me to leave my last words.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "347": {
+    "sentence": "Way too much fuuuck",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "348": {
+    "sentence": "Its hard to explain i feel everything is distant.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "349": {
+    "sentence": "Calm down snowflake. Comment stalking from a week ago is really sad, especially when you're whining about something that I'm 100% right on. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "350": {
+    "sentence": "ok so that was fucking sick",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "351": {
+    "sentence": "Today's Recaptchas were fun. I'm very good at identifying store fronts, apparently...",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "352": {
+    "sentence": "I miss the confetti cakes :(",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "353": {
+    "sentence": "I’ll be honest I really don’t care. I’m happy to know that others care about this, but eh you do you",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "354": {
+    "sentence": "[NAME] taking a backseat this episode but it sounds like he'll join the fray once [NAME] goes completely crazy.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "355": {
+    "sentence": "My friends that were badly injured from the first fight. Read my backstory comment.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "356": {
+    "sentence": "It's probably easier when they're stuck on an island",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "357": {
+    "sentence": "Kick him out. Overgrown baby.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "358": {
+    "sentence": "THIS MADE ME CRY",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "359": {
+    "sentence": "so glad we picked this guy up. was absolutely terrified when we played against him. dude was in the zone.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "360": {
+    "sentence": "I was JUST thinking about how much I enjoyed Swalla la laaaa last night too!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "361": {
+    "sentence": "It was SO hard to click the upvote button on this one. It's one of those \"I hate it. Well done\" moments.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "362": {
+    "sentence": "So happy for you :)",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "363": {
+    "sentence": "Nihilism makes me happy, but I know that’s just my opinion.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "364": {
+    "sentence": "ah, it does me heart good to see NIMBYs in the wild",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "365": {
+    "sentence": "Maybe [NAME].",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "366": {
+    "sentence": "Girlfriend weak as well, that jump was pathetic.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "367": {
+    "sentence": "HOLY SHIT CHANCE",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "368": {
+    "sentence": "I hope you get the help you need. Truly.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "369": {
+    "sentence": "Too many injuries. I predict he will be off the roster by September.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "370": {
+    "sentence": "Found my flair.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "371": {
+    "sentence": "[NAME] I hate my hometown",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "372": {
+    "sentence": "Keep going! Every day you stick with it is another victory you can cherish!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "373": {
+    "sentence": "Let's kill and eat them all. That'll stop those damned animals from deforesting my forests",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "374": {
+    "sentence": "Wtf? Really?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "375": {
+    "sentence": "[NAME] instead of [NAME] for me, but glad to see [NAME] is doing well.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "376": {
+    "sentence": "I get wound up over completely imagined conversations too 😅 I'm trying to meditate and learn to stop myself from going down the rabbit hole.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "377": {
+    "sentence": "Left handers are rejoicing over this",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "378": {
+    "sentence": "When you decide to root against your favorite team, for a better future “The hardest choices require the strongest will”",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "379": {
+    "sentence": "For the people and finding out how they end up? Sure. Other than that, it’s not great. Frustrating at best. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "380": {
+    "sentence": "No, what’s sad is saying the same message like it’s news. He’s a copy paste machine. No original thought.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "381": {
+    "sentence": "No problem, glad to help.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "382": {
+    "sentence": "Hope so but deadshot was her man too bad they had to kill him smh",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "383": {
+    "sentence": "Except forming an opinion of a topic without even having basic knowledge of said topic makes you sound pretty arrogant and entirely undercuts your opinion.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "384": {
+    "sentence": "Going to the doctor tomorrow for a checkup to make sure everything is normal and hopefully this shit is just in my head.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "385": {
+    "sentence": "Happy that you're happy, and good to see someone highlighting the good parts! Any particular streaming service you're looking to get? :D",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 1
+  },
+  "386": {
+    "sentence": "I hope for Irelands sake you're right.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "387": {
+    "sentence": "Keep going man. I’ve been enjoying reading your posts. All the best!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "388": {
+    "sentence": "Your manager sounds like an idiot. Not saying he/she is. Just sounds like it from this.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "389": {
+    "sentence": "This whole sub makes me sad.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "390": {
+    "sentence": "Cool. Good luck!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "391": {
+    "sentence": "You shouldn't be so hard on yourself. Just relax, take a deep breath, let the blood flow. Everything's going to be fine.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "392": {
+    "sentence": "I would try rubbing alcohol, high percentage. Looks greasy to me.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "393": {
+    "sentence": "Oh man that hurt to watch",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "394": {
+    "sentence": "I sure hope so",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "395": {
+    "sentence": "\"You can't stop me\" Ah yes, those playful words when referring to a sexual act...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "396": {
+    "sentence": "sadly it would take wayyyyyy more than this to ever change custody agreements. documenting it for her own sanity is a good idea, though.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "397": {
+    "sentence": "Ik I’m crying rn",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "398": {
+    "sentence": "Fine. I hope he has a fine wife and she’s fine if he shall need to pay a fine.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "399": {
+    "sentence": "I hope everyone has a nice day.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "400": {
+    "sentence": "Unfortunately for you, no one of importance cares about your absurd views. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "401": {
+    "sentence": "It would be mostly home-grown terrorism, angry at all the people fleeing from overseas terrorism.",
+    "generated_string": "A",
+    "predicted_label": 0,
+    "label": 0
+  },
+  "402": {
+    "sentence": "I hope you get the mental help that you clearly need.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "403": {
+    "sentence": "trailer fabulous!!! i miss it",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "404": {
+    "sentence": "Cheers lad :)",
+    "generated_string": "(D)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "405": {
+    "sentence": "He’s going to the Bengals at 11 and I hate it so much",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "406": {
+    "sentence": "Sending love and strength vibes <3",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "407": {
+    "sentence": "Couldn't have happened to a nicer person.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "408": {
+    "sentence": "Yeah you better hope. I just switched to combat pro from standard and I gotta say my builds are 🗿",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "409": {
+    "sentence": "I doubt people are *happy*, but they probably aren’t sad about someone who was potentially endangering others through their anti-science views.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "410": {
+    "sentence": "That shit sent me on a fucking journey to read.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "411": {
+    "sentence": "What the frick. I ordered a x box card",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "412": {
+    "sentence": "I'm sad for the bot. They only want a purpose",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "413": {
+    "sentence": "I think the biggest fucking thing is that apparently reaper has a goddamn family himself.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "414": {
+    "sentence": "the most romantic thing that can possibly happen to me",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "415": {
+    "sentence": "All I can say is.. good luck bro",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "416": {
+    "sentence": "No because thats stupid",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "417": {
+    "sentence": "Haha, some days I channel Dory from finding nemo- \"Just keep swimming, just keep swimming\". Glad to hear you have a break coming. ",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "418": {
+    "sentence": "I have an issue metabolizing medications fast. I'll wake up during surgeries so they give me a lot of drugs.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "419": {
+    "sentence": "I wanna die!",
+    "generated_string": "(A)",
+    "predicted_label": -1,
+    "label": 3
+  },
+  "420": {
+    "sentence": "BASED AND REDPILLED",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "421": {
+    "sentence": "None, I know nobody or have anyone nearby who can help.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "422": {
+    "sentence": "That's the problem I'm pointing, the media use stupid clicbait names and people get dumber and dumber.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "423": {
+    "sentence": "That all-star who won the calder",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "424": {
+    "sentence": "Thoughts and Prayers... Go get fucked, fascist redneck scum!",
+    "generated_string": "(A)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "425": {
+    "sentence": "The sea was angry that day my friends...",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "426": {
+    "sentence": "> it will not make her look like an idiot It would be hard to make her look any more like an idiot than she already does.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "427": {
+    "sentence": "Cheers, mate! I know you can do it! :)",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "428": {
+    "sentence": "I mean, they did just that in Djibouti I believe, and Sri Lanka before. Hopefully Kenya can avoid the debt trap",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "429": {
+    "sentence": "I do remember this and wanted nothing more than to kill that guy",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "430": {
+    "sentence": "good luck with your baby! i hope everything goes well for you and your SO lol",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "431": {
+    "sentence": "This hit me with de good ol memories",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "432": {
+    "sentence": "Beast milk. My favourite!",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  }
+}

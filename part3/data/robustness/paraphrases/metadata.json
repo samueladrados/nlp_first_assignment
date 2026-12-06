@@ -1,0 +1,19 @@
+{
+    "num_samples_per_class": 5,
+    "num_paraphrases": 3,
+    "lex_diversity": 40,
+    "order_diversity": 20,
+    "top_p": 0.75,
+    "max_length": 512,
+    "seed": 42,
+    "generation_seed": 42,
+    "experiment_name": "pilot",
+    "model": "kalpeshk2011/dipper-paraphraser-xxl",
+    "dataset": "cardiffnlp/tweet_eval",
+    "dataset_config": "emotion",
+    "split": "test",
+    "do_sample": true,
+    "runtime_seconds": 778.2975599765778,
+    "num_original_examples": 20,
+    "total_paraphrases": 60
+}

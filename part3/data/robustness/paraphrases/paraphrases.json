@@ -1,0 +1,542 @@
+[
+    {
+        "example_id": "id_693",
+        "original_order_idx": 693,
+        "paraphrase_id": 0,
+        "original_text": "@user Also never got me a replacement taxi so I was forced to get a new one and transport myself! #terrible #twohourwait #nohelp contd",
+        "paraphrased_text": "And they never got me a replacement taxi. I had to go and get a new one and drive myself. Terrible, two-hour wait, no help.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_693",
+        "original_order_idx": 693,
+        "paraphrase_id": 1,
+        "original_text": "@user Also never got me a replacement taxi so I was forced to get a new one and transport myself! #terrible #twohourwait #nohelp contd",
+        "paraphrased_text": "I have been waiting for 2 hours and no one sent me a replacement taxi. So I was forced to hire one and get myself home.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_693",
+        "original_order_idx": 693,
+        "paraphrase_id": 2,
+        "original_text": "@user Also never got me a replacement taxi so I was forced to get a new one and transport myself! #terrible #twohourwait #nohelp contd",
+        "paraphrased_text": "At the same time, they never called for another taxi and I had to get a new one myself! Terrible! Two-hour wait! No help!",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_282",
+        "original_order_idx": 282,
+        "paraphrase_id": 0,
+        "original_text": "@user after you said an apple pie isn't naughty I really want Chris or  @user to say 'but a cream pie is' #naughymind #rage",
+        "paraphrased_text": "After you said that apple pie is not naughty, I’d love Chris or @user to say “But a cream pie is.” #naughtymind #rage",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_282",
+        "original_order_idx": 282,
+        "paraphrase_id": 1,
+        "original_text": "@user after you said an apple pie isn't naughty I really want Chris or  @user to say 'but a cream pie is' #naughymind #rage",
+        "paraphrased_text": "“@user, after you said an apple pie is not naughty I really want Chris or @user to say, ‘But a cream pie is.’ #naughtymind #rage”",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_282",
+        "original_order_idx": 282,
+        "paraphrase_id": 2,
+        "original_text": "@user after you said an apple pie isn't naughty I really want Chris or  @user to say 'but a cream pie is' #naughymind #rage",
+        "paraphrased_text": "- But apple pie isn't naughty, @User , after you said that, I really want Chris or @User to say: 'But a cream pie is naughty.' #naughtymind #rage #rage",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_917",
+        "original_order_idx": 917,
+        "paraphrase_id": 0,
+        "original_text": "@user stand up to #sexism - let people #die for lack of funds - but make sure you stand up against #sexism-are they #mad in #Ludlow",
+        "paraphrased_text": "The Ludlow Massacre—are they mad in Ludlow? @user: Stand up to sexism. Let people die for lack of money, but make sure you stand up against sexism.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_917",
+        "original_order_idx": 917,
+        "paraphrase_id": 1,
+        "original_text": "@user stand up to #sexism - let people #die for lack of funds - but make sure you stand up against #sexism-are they #mad in #Ludlow",
+        "paraphrased_text": "#user stand up against sexism – let people die for lack of funds, but stand up against sexism – are they crazy in #Ludlow",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_917",
+        "original_order_idx": 917,
+        "paraphrase_id": 2,
+        "original_text": "@user stand up to #sexism - let people #die for lack of funds - but make sure you stand up against #sexism-are they #mad in #Ludlow",
+        "paraphrased_text": "They are crazy in Ludlow, aren’t they? @user stand up to sexism – let people die of lack of funds – but do stand up against sexism.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_684",
+        "original_order_idx": 684,
+        "paraphrase_id": 0,
+        "original_text": "@user Why are you making it so hard to return a faulty item. It's not my fault that you sent out an item that doesn't work #fuming",
+        "paraphrased_text": "Angry, \"Why are you making it so hard to return a defective item? It isn't my fault if you sent me an item that is defective.\"",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_684",
+        "original_order_idx": 684,
+        "paraphrase_id": 1,
+        "original_text": "@user Why are you making it so hard to return a faulty item. It's not my fault that you sent out an item that doesn't work #fuming",
+        "paraphrased_text": "# Furious ! Why are you making it so hard to return a defective article? It is not my fault that you sent me a defective item.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_684",
+        "original_order_idx": 684,
+        "paraphrase_id": 2,
+        "original_text": "@user Why are you making it so hard to return a faulty item. It's not my fault that you sent out an item that doesn't work #fuming",
+        "paraphrased_text": "Why are you making it so hard to return a defective item? It’s not my fault you sent a defective item out. I’m fuming.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_1286",
+        "original_order_idx": 1286,
+        "paraphrase_id": 0,
+        "original_text": "Consider the language. She says DJT Jr. Sought, wasn't promised, dirt on HRC. Will inflame the left, may compel the right to lash out.",
+        "paraphrased_text": "The language is such that she says that Junior was seeking, and not promised, dirt on H.R.C., and that it will inflame the left and possibly force the right to lash out. Think about the language.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_1286",
+        "original_order_idx": 1286,
+        "paraphrase_id": 1,
+        "original_text": "Consider the language. She says DJT Jr. Sought, wasn't promised, dirt on HRC. Will inflame the left, may compel the right to lash out.",
+        "paraphrased_text": "It’s all in the language. She’s saying that J.D. Trump Jr. was looking for dirt on HRC, and never got any. That’s going to inflame the left, and may compel the right to lash out.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_1286",
+        "original_order_idx": 1286,
+        "paraphrase_id": 2,
+        "original_text": "Consider the language. She says DJT Jr. Sought, wasn't promised, dirt on HRC. Will inflame the left, may compel the right to lash out.",
+        "paraphrased_text": "Consider her language. She says D.J. Trump Jr. was looking for dirt on H.R.C. and that she wasn’t promised any. That’s going to inflame the left, and may force the right to strike back.",
+        "label": 0,
+        "emotion": "anger"
+    },
+    {
+        "example_id": "id_1168",
+        "original_order_idx": 1168,
+        "paraphrase_id": 0,
+        "original_text": "@user Just one? 😄  Cress and Thorne from the Lunar Chronicles. Good character arcs + absolutely adorable.",
+        "paraphrased_text": "@user Just one? Cress and Thorne from the Lunar Chronicles. Both have great character arcs and are utterly adorable.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1168",
+        "original_order_idx": 1168,
+        "paraphrase_id": 1,
+        "original_text": "@user Just one? 😄  Cress and Thorne from the Lunar Chronicles. Good character arcs + absolutely adorable.",
+        "paraphrased_text": "At the very least, you can have the couple of Cress and Thorne from The Lunar Chronicles. The characters develop in a very interesting way, and they are completely adorable.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1168",
+        "original_order_idx": 1168,
+        "paraphrase_id": 2,
+        "original_text": "@user Just one? 😄  Cress and Thorne from the Lunar Chronicles. Good character arcs + absolutely adorable.",
+        "paraphrased_text": "The ONE favorite couple? Cress and Thorne from The Lunar Chronicles. Good character arcs and adorable.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_373",
+        "original_order_idx": 373,
+        "paraphrase_id": 0,
+        "original_text": "What a raucous crowd today @user #GCSArtsPD17! How often does one hear applause and cheers at PD?! #excitement @user @user",
+        "paraphrased_text": "#Gallery__Conference #GCS #Arts #PD17 What a boisterous crowd today! How often do you hear applause and cheers at a PD!",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_373",
+        "original_order_idx": 373,
+        "paraphrase_id": 1,
+        "original_text": "What a raucous crowd today @user #GCSArtsPD17! How often does one hear applause and cheers at PD?! #excitement @user @user",
+        "paraphrased_text": "#excitement @user #GCSArtsPD17! What a noisy mob today!",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_373",
+        "original_order_idx": 373,
+        "paraphrase_id": 2,
+        "original_text": "What a raucous crowd today @user #GCSArtsPD17! How often does one hear applause and cheers at PD?! #excitement @user @user",
+        "paraphrased_text": "What a noisy audience today @user #gcspd17! How often do we hear cheers and applause at a PD?",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1219",
+        "original_order_idx": 1219,
+        "paraphrase_id": 0,
+        "original_text": "Elle: a delicious, dark, perverse work of intrigue, streaked with cruel humour. Superb performance from Isabelle Huppert. A one off #ElleDVD",
+        "paraphrased_text": "Elle, a delicious, dark, perverse story, pervaded with humor. Superb performance from Isabelle Huppert. One-of-a-kind.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1219",
+        "original_order_idx": 1219,
+        "paraphrase_id": 1,
+        "original_text": "Elle: a delicious, dark, perverse work of intrigue, streaked with cruel humour. Superb performance from Isabelle Huppert. A one off #ElleDVD",
+        "paraphrased_text": "Elle: a delicious, dark, perverse, intrigue film, laced with bitter humor. Superb performance by Isabelle Huppert. A must-have.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1219",
+        "original_order_idx": 1219,
+        "paraphrase_id": 2,
+        "original_text": "Elle: a delicious, dark, perverse work of intrigue, streaked with cruel humour. Superb performance from Isabelle Huppert. A one off #ElleDVD",
+        "paraphrased_text": "#ElleDVD is a work of delicious, perverse intrigue, laced with a gleam of dark humour. A superb performance from Isabelle Huppert.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_91",
+        "original_order_idx": 91,
+        "paraphrase_id": 0,
+        "original_text": "@user 😂 He looked like a sea weed version of cousin IT from adams family and was reaaaally tall.",
+        "paraphrased_text": "“He looked like a seaweed cousin to the Adams family and was aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_91",
+        "original_order_idx": 91,
+        "paraphrase_id": 1,
+        "original_text": "@user 😂 He looked like a sea weed version of cousin IT from adams family and was reaaaally tall.",
+        "paraphrased_text": "“He looked like a seaweed version of Cousin It from The Adams Family and was really tall.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_91",
+        "original_order_idx": 91,
+        "paraphrase_id": 2,
+        "original_text": "@user 😂 He looked like a sea weed version of cousin IT from adams family and was reaaaally tall.",
+        "paraphrased_text": "He looked like a kelp-based cousin It, from the Adams family, and was really tall.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1176",
+        "original_order_idx": 1176,
+        "paraphrase_id": 0,
+        "original_text": "You want to know why I was laughing? It was a #solemn occasion, that's why. And she was always laughing, wasn't she? #VSS365",
+        "paraphrased_text": "Do you want to know why I was laughing? And she was always laughing, wasn't she? It was a solemn occasion, that's why. ...",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1176",
+        "original_order_idx": 1176,
+        "paraphrase_id": 1,
+        "original_text": "You want to know why I was laughing? It was a #solemn occasion, that's why. And she was always laughing, wasn't she? #VSS365",
+        "paraphrased_text": "You want to know why I was laughing? Because she always laughed, wasn’t she? Because it was a serious occasion. I was laughing with her and at her.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_1176",
+        "original_order_idx": 1176,
+        "paraphrase_id": 2,
+        "original_text": "You want to know why I was laughing? It was a #solemn occasion, that's why. And she was always laughing, wasn't she? #VSS365",
+        "paraphrased_text": "“You want to know why I was laughing? She was always laughing, wasn’t she? It was a solemn occasion, that’s why.” And with that, in an unconcerned tone, he left the room.",
+        "label": 1,
+        "emotion": "joy"
+    },
+    {
+        "example_id": "id_265",
+        "original_order_idx": 265,
+        "paraphrase_id": 0,
+        "original_text": "Usually the things you are most #afraid of are the most #worthwhile. #FACT #TeamFollowBack #rocktheretweet",
+        "paraphrased_text": "#FACT Usually the things you are most afraid of are the most worth doing. #FACT #teamfollowback #rocktheretweet",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_265",
+        "original_order_idx": 265,
+        "paraphrase_id": 1,
+        "original_text": "Usually the things you are most #afraid of are the most #worthwhile. #FACT #TeamFollowBack #rocktheretweet",
+        "paraphrased_text": "Usually the things you are most afraid of are the most rewarding. #FACT #rocktheretweet #teamfollowback",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_265",
+        "original_order_idx": 265,
+        "paraphrase_id": 2,
+        "original_text": "Usually the things you are most #afraid of are the most #worthwhile. #FACT #TeamFollowBack #rocktheretweet",
+        "paraphrased_text": "The things you’re most afraid of are usually the most worth doing. #FACT #teamfollowback #rocktheretweet #fact",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1291",
+        "original_order_idx": 1291,
+        "paraphrase_id": 0,
+        "original_text": "@user Stop fearing and stop fearmongering. You are much better than that.",
+        "paraphrased_text": "@user: Stop fearing and stop spreading fears. You're better than that.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1291",
+        "original_order_idx": 1291,
+        "paraphrase_id": 1,
+        "original_text": "@user Stop fearing and stop fearmongering. You are much better than that.",
+        "paraphrased_text": "I merely added, “You should stop being afraid and you should stop spreading fear. You’re much better than that.”",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1291",
+        "original_order_idx": 1291,
+        "paraphrase_id": 2,
+        "original_text": "@user Stop fearing and stop fearmongering. You are much better than that.",
+        "paraphrased_text": "Stop fearing and stop scaring. You are much better than that.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1169",
+        "original_order_idx": 1169,
+        "paraphrase_id": 0,
+        "original_text": "Thank you, @user for using the Afghanistan policy of #44... he was pretty smart! \\n\\nP.S. Do not look directly at the sun! #bad",
+        "paraphrased_text": "Thank you, @user, for adopting the Afghanistan policy of the 44th Congress... he was quite intelligent! P.S. Do not look into the sun. * * *",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1169",
+        "original_order_idx": 1169,
+        "paraphrase_id": 1,
+        "original_text": "Thank you, @user for using the Afghanistan policy of #44... he was pretty smart! \\n\\nP.S. Do not look directly at the sun! #bad",
+        "paraphrased_text": "Thank you, @user, for using the policy towards Afghanistan of #44. It was quite clever! P.S. Do not look directly into the sun! This is a bad habit.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1169",
+        "original_order_idx": 1169,
+        "paraphrase_id": 2,
+        "original_text": "Thank you, @user for using the Afghanistan policy of #44... he was pretty smart! \\n\\nP.S. Do not look directly at the sun! #bad",
+        "paraphrased_text": "Thank you, @USER, for adopting the Afghanistan policy of number 44 ... that was a good idea of his! P.S. Don’t look at the sun! #Bad advice",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1007",
+        "original_order_idx": 1007,
+        "paraphrase_id": 0,
+        "original_text": "@user DO THE THING enrage all the people who cannot Do The Thing",
+        "paraphrased_text": "‘D.A.S.H. : Do the Thing, enrage all people who cannot Do the Thing, and give them all the chance of bringing their own devilment upon themselves!’",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1007",
+        "original_order_idx": 1007,
+        "paraphrase_id": 1,
+        "original_text": "@user DO THE THING enrage all the people who cannot Do The Thing",
+        "paraphrased_text": "Do the Thing! Enrage all those who cannot do the Thing.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_1007",
+        "original_order_idx": 1007,
+        "paraphrase_id": 2,
+        "original_text": "@user DO THE THING enrage all the people who cannot Do The Thing",
+        "paraphrased_text": "Enrage all the people who cannot do the Thing.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_37",
+        "original_order_idx": 37,
+        "paraphrase_id": 0,
+        "original_text": "sleep is and will always be one of the best remedies for a tired and weary soul",
+        "paraphrased_text": "Sleep is and always will be one of the best remedies for a tired and weary soul.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_37",
+        "original_order_idx": 37,
+        "paraphrase_id": 1,
+        "original_text": "sleep is and will always be one of the best remedies for a tired and weary soul",
+        "paraphrased_text": "Sleep is and will always be one of the best remedies for a weary and over-wrought soul.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_37",
+        "original_order_idx": 37,
+        "paraphrase_id": 2,
+        "original_text": "sleep is and will always be one of the best remedies for a tired and weary soul",
+        "paraphrased_text": "Sleep is and will always be one of the best remedies for a tired and weary soul.",
+        "label": 2,
+        "emotion": "optimism"
+    },
+    {
+        "example_id": "id_541",
+        "original_order_idx": 541,
+        "paraphrase_id": 0,
+        "original_text": "No, I'm not 'depressed because of the weather,' I'm depressed because I have #depression #sicknotweak",
+        "paraphrased_text": "No, I’m not ‘depressed because of the weather’, I’m depressed because I’m depressed. Sick not weak.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_541",
+        "original_order_idx": 541,
+        "paraphrase_id": 1,
+        "original_text": "No, I'm not 'depressed because of the weather,' I'm depressed because I have #depression #sicknotweak",
+        "paraphrased_text": "I’m not depressed because of the weather, I’m depressed because I’m sick, not weak.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_541",
+        "original_order_idx": 541,
+        "paraphrase_id": 2,
+        "original_text": "No, I'm not 'depressed because of the weather,' I'm depressed because I have #depression #sicknotweak",
+        "paraphrased_text": "No, I am not “depressed because of the weather.” I am depressed because I have depression. I am sick, not weak.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_1244",
+        "original_order_idx": 1244,
+        "paraphrase_id": 0,
+        "original_text": "@user This thread is a bunch of Putin lovers rejoicing over a video posted by Iranian state television. Sad!",
+        "paraphrased_text": "This thread is a bunch of lovers of Vladimir Putin congratulating each other over a film on state-run Iranian TV. What a sad sight!",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_1244",
+        "original_order_idx": 1244,
+        "paraphrase_id": 1,
+        "original_text": "@user This thread is a bunch of Putin lovers rejoicing over a video posted by Iranian state television. Sad!",
+        "paraphrased_text": "This thread is a group of Putin's partisans cheering a clip from state-run Iranian TV. Sad!",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_1244",
+        "original_order_idx": 1244,
+        "paraphrase_id": 2,
+        "original_text": "@user This thread is a bunch of Putin lovers rejoicing over a video posted by Iranian state television. Sad!",
+        "paraphrased_text": "This thread is full of the fans of the Putin, who are rejoicing over the film by the Iranian state-television. It is sad!",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_138",
+        "original_order_idx": 138,
+        "paraphrase_id": 0,
+        "original_text": "@user Goddess, that poor girl 🙁",
+        "paraphrased_text": "The poor girl!",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_138",
+        "original_order_idx": 138,
+        "paraphrase_id": 1,
+        "original_text": "@user Goddess, that poor girl 🙁",
+        "paraphrased_text": "Goddess, that poor girl, she",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_138",
+        "original_order_idx": 138,
+        "paraphrase_id": 2,
+        "original_text": "@user Goddess, that poor girl 🙁",
+        "paraphrased_text": "The poor girl! My God!",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_396",
+        "original_order_idx": 396,
+        "paraphrase_id": 0,
+        "original_text": "@user Don Jr lawyered up with the wrong folk. He aint so bright.",
+        "paraphrased_text": "Don Jr. has hired the wrong lawyers. He’s not so bright.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_396",
+        "original_order_idx": 396,
+        "paraphrase_id": 1,
+        "original_text": "@user Don Jr lawyered up with the wrong folk. He aint so bright.",
+        "paraphrased_text": "Don Jr. has enlisted the wrong sort. He ain’t so bright.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_396",
+        "original_order_idx": 396,
+        "paraphrase_id": 2,
+        "original_text": "@user Don Jr lawyered up with the wrong folk. He aint so bright.",
+        "paraphrased_text": "DON JR. HE'S got a lawyer with the wrong people. He's not so smart.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_410",
+        "original_order_idx": 410,
+        "paraphrase_id": 0,
+        "original_text": "There's nothing more #depressing to me than thinking about how many times I will shave my legs in my lifetime. #showerthoughts #writer",
+        "paraphrased_text": "#Showerthoughts #Writer There’s nothing more depressing for me than thinking about how many times I’ll have to shave my legs in my lifetime.",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_410",
+        "original_order_idx": 410,
+        "paraphrase_id": 1,
+        "original_text": "There's nothing more #depressing to me than thinking about how many times I will shave my legs in my lifetime. #showerthoughts #writer",
+        "paraphrased_text": "There’s nothing more depressing than thinking about how many times I’ll have to shave my legs in my lifetime. #showerthoughts #writer",
+        "label": 3,
+        "emotion": "sadness"
+    },
+    {
+        "example_id": "id_410",
+        "original_order_idx": 410,
+        "paraphrase_id": 2,
+        "original_text": "There's nothing more #depressing to me than thinking about how many times I will shave my legs in my lifetime. #showerthoughts #writer",
+        "paraphrased_text": "#showerthoughts #writer There’s nothing more depressing than thinking about how many times I’ll shave my legs in my lifetime.",
+        "label": 3,
+        "emotion": "sadness"
+    }
+]

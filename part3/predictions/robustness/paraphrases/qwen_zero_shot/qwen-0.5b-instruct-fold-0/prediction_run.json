@@ -1,0 +1,18 @@
+{
+  "model_type": "0-shot",
+  "model_name": "qwen-0.5b-instruct",
+  "fold": 0,
+  "seed": 0,
+  "batch_size": 1,
+  "max_new_tokens": 4,
+  "instruction": "You are a bot that predicts the emotion expressed in a tweet.\n            The options are: (A) anger, (B) joy, (C) optimism, (D) sadness.\n            Just respond with the letter of the emotion (A/B/C/D).",
+  "instruction_id": 0,
+  "few_shot_training_indices": [],
+  "num_examples_per_class": 1,
+  "shuffle_examples": false,
+  "do_sample": false,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "parser": "strict",
+  "retries": 0
+}

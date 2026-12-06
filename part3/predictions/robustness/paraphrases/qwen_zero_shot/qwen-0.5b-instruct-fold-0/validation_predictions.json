@@ -1,0 +1,362 @@
+{
+  "0": {
+    "sentence": "And they never got me a replacement taxi. I had to go and get a new one and drive myself. Terrible, two-hour wait, no help.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "1": {
+    "sentence": "I have been waiting for 2 hours and no one sent me a replacement taxi. So I was forced to hire one and get myself home.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "2": {
+    "sentence": "At the same time, they never called for another taxi and I had to get a new one myself! Terrible! Two-hour wait! No help!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "3": {
+    "sentence": "After you said that apple pie is not naughty, I’d love Chris or @user to say “But a cream pie is.” #naughtymind #rage",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "4": {
+    "sentence": "“@user, after you said an apple pie is not naughty I really want Chris or @user to say, ‘But a cream pie is.’ #naughtymind #rage”",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "5": {
+    "sentence": "- But apple pie isn't naughty, @User , after you said that, I really want Chris or @User to say: 'But a cream pie is naughty.' #naughtymind #rage #rage",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "6": {
+    "sentence": "The Ludlow Massacre—are they mad in Ludlow? @user: Stand up to sexism. Let people die for lack of money, but make sure you stand up against sexism.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "7": {
+    "sentence": "#user stand up against sexism – let people die for lack of funds, but stand up against sexism – are they crazy in #Ludlow",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "8": {
+    "sentence": "They are crazy in Ludlow, aren’t they? @user stand up to sexism – let people die of lack of funds – but do stand up against sexism.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 0
+  },
+  "9": {
+    "sentence": "Angry, \"Why are you making it so hard to return a defective item? It isn't my fault if you sent me an item that is defective.\"",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "10": {
+    "sentence": "# Furious ! Why are you making it so hard to return a defective article? It is not my fault that you sent me a defective item.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "11": {
+    "sentence": "Why are you making it so hard to return a defective item? It’s not my fault you sent a defective item out. I’m fuming.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "12": {
+    "sentence": "The language is such that she says that Junior was seeking, and not promised, dirt on H.R.C., and that it will inflame the left and possibly force the right to lash out. Think about the language.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "13": {
+    "sentence": "It’s all in the language. She’s saying that J.D. Trump Jr. was looking for dirt on HRC, and never got any. That’s going to inflame the left, and may compel the right to lash out.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "14": {
+    "sentence": "Consider her language. She says D.J. Trump Jr. was looking for dirt on H.R.C. and that she wasn’t promised any. That’s going to inflame the left, and may force the right to strike back.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 0
+  },
+  "15": {
+    "sentence": "@user Just one? Cress and Thorne from the Lunar Chronicles. Both have great character arcs and are utterly adorable.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "16": {
+    "sentence": "At the very least, you can have the couple of Cress and Thorne from The Lunar Chronicles. The characters develop in a very interesting way, and they are completely adorable.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "17": {
+    "sentence": "The ONE favorite couple? Cress and Thorne from The Lunar Chronicles. Good character arcs and adorable.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "18": {
+    "sentence": "#Gallery__Conference #GCS #Arts #PD17 What a boisterous crowd today! How often do you hear applause and cheers at a PD!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "19": {
+    "sentence": "#excitement @user #GCSArtsPD17! What a noisy mob today!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "20": {
+    "sentence": "What a noisy audience today @user #gcspd17! How often do we hear cheers and applause at a PD?",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "21": {
+    "sentence": "Elle, a delicious, dark, perverse story, pervaded with humor. Superb performance from Isabelle Huppert. One-of-a-kind.",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 1
+  },
+  "22": {
+    "sentence": "Elle: a delicious, dark, perverse, intrigue film, laced with bitter humor. Superb performance by Isabelle Huppert. A must-have.",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 1
+  },
+  "23": {
+    "sentence": "#ElleDVD is a work of delicious, perverse intrigue, laced with a gleam of dark humour. A superb performance from Isabelle Huppert.",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 1
+  },
+  "24": {
+    "sentence": "“He looked like a seaweed cousin to the Adams family and was aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "25": {
+    "sentence": "“He looked like a seaweed version of Cousin It from The Adams Family and was really tall.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "26": {
+    "sentence": "He looked like a kelp-based cousin It, from the Adams family, and was really tall.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "27": {
+    "sentence": "Do you want to know why I was laughing? And she was always laughing, wasn't she? It was a solemn occasion, that's why. ...",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "28": {
+    "sentence": "You want to know why I was laughing? Because she always laughed, wasn’t she? Because it was a serious occasion. I was laughing with her and at her.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 1
+  },
+  "29": {
+    "sentence": "“You want to know why I was laughing? She was always laughing, wasn’t she? It was a solemn occasion, that’s why.” And with that, in an unconcerned tone, he left the room.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 1
+  },
+  "30": {
+    "sentence": "#FACT Usually the things you are most afraid of are the most worth doing. #FACT #teamfollowback #rocktheretweet",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "31": {
+    "sentence": "Usually the things you are most afraid of are the most rewarding. #FACT #rocktheretweet #teamfollowback",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "32": {
+    "sentence": "The things you’re most afraid of are usually the most worth doing. #FACT #teamfollowback #rocktheretweet #fact",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "33": {
+    "sentence": "@user: Stop fearing and stop spreading fears. You're better than that.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "34": {
+    "sentence": "I merely added, “You should stop being afraid and you should stop spreading fear. You’re much better than that.”",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "35": {
+    "sentence": "Stop fearing and stop scaring. You are much better than that.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "36": {
+    "sentence": "Thank you, @user, for adopting the Afghanistan policy of the 44th Congress... he was quite intelligent! P.S. Do not look into the sun. * * *",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "37": {
+    "sentence": "Thank you, @user, for using the policy towards Afghanistan of #44. It was quite clever! P.S. Do not look directly into the sun! This is a bad habit.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "38": {
+    "sentence": "Thank you, @USER, for adopting the Afghanistan policy of number 44 ... that was a good idea of his! P.S. Don’t look at the sun! #Bad advice",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "39": {
+    "sentence": "‘D.A.S.H. : Do the Thing, enrage all people who cannot Do the Thing, and give them all the chance of bringing their own devilment upon themselves!’",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "40": {
+    "sentence": "Do the Thing! Enrage all those who cannot do the Thing.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "41": {
+    "sentence": "Enrage all the people who cannot do the Thing.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 2
+  },
+  "42": {
+    "sentence": "Sleep is and always will be one of the best remedies for a tired and weary soul.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "43": {
+    "sentence": "Sleep is and will always be one of the best remedies for a weary and over-wrought soul.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "44": {
+    "sentence": "Sleep is and will always be one of the best remedies for a tired and weary soul.",
+    "generated_string": "(B)",
+    "predicted_label": -1,
+    "label": 2
+  },
+  "45": {
+    "sentence": "No, I’m not ‘depressed because of the weather’, I’m depressed because I’m depressed. Sick not weak.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "46": {
+    "sentence": "I’m not depressed because of the weather, I’m depressed because I’m sick, not weak.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "47": {
+    "sentence": "No, I am not “depressed because of the weather.” I am depressed because I have depression. I am sick, not weak.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "48": {
+    "sentence": "This thread is a bunch of lovers of Vladimir Putin congratulating each other over a film on state-run Iranian TV. What a sad sight!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "49": {
+    "sentence": "This thread is a group of Putin's partisans cheering a clip from state-run Iranian TV. Sad!",
+    "generated_string": "D",
+    "predicted_label": 3,
+    "label": 3
+  },
+  "50": {
+    "sentence": "This thread is full of the fans of the Putin, who are rejoicing over the film by the Iranian state-television. It is sad!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "51": {
+    "sentence": "The poor girl!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "52": {
+    "sentence": "Goddess, that poor girl, she",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "53": {
+    "sentence": "The poor girl! My God!",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "54": {
+    "sentence": "Don Jr. has hired the wrong lawyers. He’s not so bright.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "55": {
+    "sentence": "Don Jr. has enlisted the wrong sort. He ain’t so bright.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "56": {
+    "sentence": "DON JR. HE'S got a lawyer with the wrong people. He's not so smart.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "57": {
+    "sentence": "#Showerthoughts #Writer There’s nothing more depressing for me than thinking about how many times I’ll have to shave my legs in my lifetime.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "58": {
+    "sentence": "There’s nothing more depressing than thinking about how many times I’ll have to shave my legs in my lifetime. #showerthoughts #writer",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  },
+  "59": {
+    "sentence": "#showerthoughts #writer There’s nothing more depressing than thinking about how many times I’ll shave my legs in my lifetime.",
+    "generated_string": "B",
+    "predicted_label": 1,
+    "label": 3
+  }
+}
